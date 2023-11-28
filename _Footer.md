@@ -1,1 +1,2 @@
-Сделал форк проекта [victordibia/autogen-ui](https://github.com/victordibia/autogen-ui)
+- Сделал форк проекта [victordibia/autogen-ui](https://github.com/victordibia/autogen-ui)
+- Изменил ассистентов на копирайтера и маркетолога и сделал групповой чат
